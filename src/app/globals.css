@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+:root {
+  --background: #050f23;
+  --background-secondary: #0b1d3f;
+  --foreground: #f5f2e6;
+  --foreground-muted: rgba(245, 242, 230, 0.7);
+  --accent: #d3b36f;
+  --accent-soft: #e0c580;
+  --emerald: #84d1c6;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-foreground-muted: var(--foreground-muted);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-emerald: var(--emerald);
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+}
+
+body {
+  background: radial-gradient(
+      circle at top right,
+      rgba(211, 179, 111, 0.12),
+      transparent 45%
+    ),
+    linear-gradient(160deg, rgba(5, 15, 35, 0.95), rgba(11, 29, 63, 1));
+  color: var(--foreground);
+  font-family: var(--font-body), "Plus Jakarta Sans", system-ui, -apple-system,
+    BlinkMacSystemFont, "Segoe UI", sans-serif;
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display), "Playfair Display", serif;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+p {
+  color: var(--foreground-muted);
+}
